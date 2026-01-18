@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Region,Category,Sub_Category,Product_Name,Sales,Profit
+ORD-1000,2023-01-01,Central,Technology,Tables,Product-0,1877.51,-158.53
+ORD-1001,2023-01-02,South,Furniture,Chairs,Product-1,4319.23,-752.2
+ORD-1002,2023-01-03,East,Furniture,Binders,Product-2,1175.6,141.07
+ORD-1003,2023-01-04,Central,Technology,Binders,Product-3,4875.28,-427.32
+ORD-1004,2023-01-05,Central,Furniture,Storage,Product-4,3920.82,-431.27
+ORD-1005,2023-01-06,South,Technology,Tables,Product-5,659.77,-102.74
+ORD-1006,2023-01-07,East,Office Supplies,Accessories,Product-6,2872.31,-426.09
+ORD-1007,2023-01-08,East,Furniture,Storage,Product-7,4928.3,455.06
+ORD-1008,2023-01-09,Central,Office Supplies,Tables,Product-8,2408.22,347.03
+ORD-1009,2023-01-10,West,Technology,Storage,Product-9,992.32,-1.3
+ORD-1010,2023-01-11,Central,Office Supplies,Accessories,Product-10,2475.41,98.89
+ORD-1011,2023-01-12,Central,Office Supplies,Phones,Product-11,2611.04,373.34
+ORD-1012,2023-01-13,Central,Technology,Phones,Product-12,3734.27,-714.4
+ORD-1013,2023-01-14,Central,Office Supplies,Phones,Product-13,3524.34,-135.46
+ORD-1014,2023-01-15,South,Office Supplies,Phones,Product-14,2072.5,593.87
+ORD-1015,2023-01-16,East,Technology,Chairs,Product-15,1168.31,105.21
+ORD-1016,2023-01-17,South,Office Supplies,Phones,Product-16,3260.77,-237.67
+ORD-1017,2023-01-18,South,Technology,Accessories,Product-17,2166.35,131.85
+ORD-1018,2023-01-19,South,Office Supplies,Binders,Product-18,748.15,-21.45
+ORD-1019,2023-01-20,Central,Technology,Binders,Product-19,4512.8,298.4
+ORD-1020,2023-01-21,West,Technology,Chairs,Product-20,3486.99,-478.17
+ORD-1021,2023-01-22,East,Office Supplies,Phones,Product-21,3447.6,-460.75
+ORD-1022,2023-01-23,West,Office Supplies,Phones,Product-22,4130.66,-529.67
+ORD-1023,2023-01-24,South,Office Supplies,Phones,Product-23,2695.34,727.5
+ORD-1024,2023-01-25,South,Furniture,Storage,Product-24,4093.77,681.41
+ORD-1025,2023-01-26,West,Furniture,Tables,Product-25,2540.64,-301.85
+ORD-1026,2023-01-27,West,Furniture,Storage,Product-26,429.16,-45.42
+ORD-1027,2023-01-28,West,Technology,Tables,Product-27,2085.72,345.01
+ORD-1028,2023-01-29,South,Office Supplies,Phones,Product-28,2537.58,-309.38
+ORD-1029,2023-01-30,South,Technology,Phones,Product-29,3628.99,-300.19
+ORD-1030,2023-01-31,East,Furniture,Storage,Product-30,622.24,175.27
+ORD-1031,2023-02-01,East,Office Supplies,Storage,Product-31,786.09,-56.87
+ORD-1032,2023-02-02,South,Technology,Tables,Product-32,1392.05,182.1
+ORD-1033,2023-02-03,West,Office Supplies,Binders,Product-33,1405.84,406.73
+ORD-1034,2023-02-04,West,Technology,Tables,Product-34,3687.7,-47.39
+ORD-1035,2023-02-05,East,Office Supplies,Storage,Product-35,1328.58,-254.08
+ORD-1036,2023-02-06,South,Furniture,Accessories,Product-36,3202.18,-249.53
+ORD-1037,2023-02-07,East,Furniture,Storage,Product-37,2521.94,543.32
+ORD-1038,2023-02-08,East,Office Supplies,Accessories,Product-38,2909.14,675.81
+ORD-1039,2023-02-09,Central,Technology,Chairs,Product-39,4206.72,775.13
+ORD-1040,2023-02-10,Central,Furniture,Storage,Product-40,2081.47,-298.58
+ORD-1041,2023-02-11,Central,Furniture,Chairs,Product-41,3877.47,766.79
+ORD-1042,2023-02-12,West,Furniture,Binders,Product-42,2167.98,562.24
+ORD-1043,2023-02-13,South,Office Supplies,Tables,Product-43,1833.97,183.96
+ORD-1044,2023-02-14,South,Office Supplies,Accessories,Product-44,4797.27,1297.36
+ORD-1045,2023-02-15,South,Technology,Tables,Product-45,1003.42,214.15
+ORD-1046,2023-02-16,South,Technology,Chairs,Product-46,542.65,72.44
+ORD-1047,2023-02-17,Central,Technology,Accessories,Product-47,3877.83,343.55
+ORD-1048,2023-02-18,West,Office Supplies,Tables,Product-48,434.42,-11.17
+ORD-1049,2023-02-19,West,Office Supplies,Storage,Product-49,4201.69,-505.7
+ORD-1050,2023-02-20,Central,Technology,Phones,Product-50,2242.25,229.78
+ORD-1051,2023-02-21,West,Technology,Chairs,Product-51,4586.02,-187.77
+ORD-1052,2023-02-22,Central,Office Supplies,Tables,Product-52,3635.51,847.87
+ORD-1053,2023-02-23,South,Technology,Chairs,Product-53,3090.98,917.0
+ORD-1054,2023-02-24,Central,Furniture,Chairs,Product-54,4751.6,837.3
+ORD-1055,2023-02-25,South,Office Supplies,Accessories,Product-55,2043.58,-316.26
+ORD-1056,2023-02-26,South,Technology,Accessories,Product-56,4775.03,-265.76
+ORD-1057,2023-02-27,East,Office Supplies,Phones,Product-57,761.51,-110.76
+ORD-1058,2023-02-28,Central,Furniture,Storage,Product-58,2470.4,309.43
+ORD-1059,2023-03-01,East,Office Supplies,Chairs,Product-59,1422.56,259.75
+ORD-1060,2023-03-02,Central,Office Supplies,Tables,Product-60,2745.23,721.55
+ORD-1061,2023-03-03,Central,Office Supplies,Binders,Product-61,893.87,17.06
+ORD-1062,2023-03-04,East,Office Supplies,Chairs,Product-62,4223.5,1058.78
+ORD-1063,2023-03-05,East,Furniture,Chairs,Product-63,4247.4,1014.9
+ORD-1064,2023-03-06,Central,Office Supplies,Phones,Product-64,4780.66,-197.93
+ORD-1065,2023-03-07,West,Office Supplies,Storage,Product-65,857.89,201.13
+ORD-1066,2023-03-08,South,Technology,Binders,Product-66,3154.33,-38.37
+ORD-1067,2023-03-09,East,Office Supplies,Accessories,Product-67,2423.76,-124.98
+ORD-1068,2023-03-10,South,Technology,Accessories,Product-68,1787.48,222.61
+ORD-1069,2023-03-11,West,Furniture,Tables,Product-69,1822.55,-65.26
+ORD-1070,2023-03-12,West,Furniture,Binders,Product-70,2122.69,244.33
+ORD-1071,2023-03-13,West,Furniture,Accessories,Product-71,3554.14,372.89
+ORD-1072,2023-03-14,East,Furniture,Tables,Product-72,3031.6,247.74
+ORD-1073,2023-03-15,West,Technology,Storage,Product-73,2352.44,-23.03
+ORD-1074,2023-03-16,East,Office Supplies,Tables,Product-74,472.07,35.05
+ORD-1075,2023-03-17,West,Furniture,Accessories,Product-75,481.05,47.26
+ORD-1076,2023-03-18,South,Office Supplies,Phones,Product-76,111.46,8.12
+ORD-1077,2023-03-19,South,Technology,Phones,Product-77,4841.73,107.53
+ORD-1078,2023-03-20,Central,Technology,Phones,Product-78,125.74,-24.23
+ORD-1079,2023-03-21,South,Technology,Accessories,Product-79,605.16,56.6
+ORD-1080,2023-03-22,Central,Furniture,Phones,Product-80,1641.52,-190.05
+ORD-1081,2023-03-23,South,Office Supplies,Binders,Product-81,4056.41,491.99
+ORD-1082,2023-03-24,East,Office Supplies,Storage,Product-82,4814.28,864.99
+ORD-1083,2023-03-25,South,Office Supplies,Tables,Product-83,3971.07,199.44
+ORD-1084,2023-03-26,Central,Technology,Tables,Product-84,3483.75,247.98
+ORD-1085,2023-03-27,Central,Furniture,Accessories,Product-85,2654.37,731.91
+ORD-1086,2023-03-28,West,Technology,Phones,Product-86,524.86,117.35
+ORD-1087,2023-03-29,East,Technology,Phones,Product-87,4795.04,1232.89
+ORD-1088,2023-03-30,South,Office Supplies,Chairs,Product-88,3816.12,789.49
+ORD-1089,2023-03-31,West,Technology,Storage,Product-89,3230.85,-470.22
+ORD-1090,2023-04-01,South,Office Supplies,Binders,Product-90,3819.28,-479.34
+ORD-1091,2023-04-02,South,Furniture,Tables,Product-91,3648.11,230.97
+ORD-1092,2023-04-03,West,Office Supplies,Chairs,Product-92,3222.43,-248.01
+ORD-1093,2023-04-04,West,Furniture,Chairs,Product-93,4904.83,188.09
+ORD-1094,2023-04-05,West,Office Supplies,Accessories,Product-94,4526.48,-12.75
+ORD-1095,2023-04-06,West,Technology,Tables,Product-95,3268.66,244.19
+ORD-1096,2023-04-07,West,Technology,Accessories,Product-96,3496.56,606.44
+ORD-1097,2023-04-08,South,Furniture,Binders,Product-97,352.82,55.66
+ORD-1098,2023-04-09,West,Furniture,Chairs,Product-98,3382.6,205.04
+ORD-1099,2023-04-10,East,Furniture,Chairs,Product-99,316.41,66.82
+ORD-1100,2023-04-11,Central,Office Supplies,Storage,Product-100,2982.49,46.02
+ORD-1101,2023-04-12,West,Office Supplies,Binders,Product-101,4996.83,1241.0
+ORD-1102,2023-04-13,West,Furniture,Chairs,Product-102,2823.45,-464.06
+ORD-1103,2023-04-14,South,Technology,Binders,Product-103,2418.73,670.79
+ORD-1104,2023-04-15,West,Office Supplies,Tables,Product-104,1632.99,207.96
+ORD-1105,2023-04-16,West,Office Supplies,Phones,Product-105,690.56,-6.88
+ORD-1106,2023-04-17,West,Office Supplies,Chairs,Product-106,3682.02,-373.44
+ORD-1107,2023-04-18,South,Furniture,Storage,Product-107,1043.74,41.32
+ORD-1108,2023-04-19,West,Furniture,Tables,Product-108,664.88,-68.3
+ORD-1109,2023-04-20,Central,Furniture,Binders,Product-109,2166.64,-253.14
+ORD-1110,2023-04-21,South,Furniture,Accessories,Product-110,3997.18,434.4
+ORD-1111,2023-04-22,Central,Furniture,Tables,Product-111,3750.82,230.83
+ORD-1112,2023-04-23,South,Technology,Chairs,Product-112,368.92,49.82
+ORD-1113,2023-04-24,West,Technology,Binders,Product-113,2330.2,617.04
+ORD-1114,2023-04-25,Central,Furniture,Phones,Product-114,2659.93,175.9
+ORD-1115,2023-04-26,South,Office Supplies,Tables,Product-115,3258.28,294.76
+ORD-1116,2023-04-27,East,Furniture,Chairs,Product-116,3285.82,-509.92
+ORD-1117,2023-04-28,West,Technology,Storage,Product-117,1887.02,299.69
+ORD-1118,2023-04-29,South,Technology,Accessories,Product-118,2847.32,-0.13
+ORD-1119,2023-04-30,East,Office Supplies,Binders,Product-119,2457.2,708.56
+ORD-1120,2023-05-01,South,Technology,Tables,Product-120,4436.49,938.7
+ORD-1121,2023-05-02,East,Furniture,Tables,Product-121,2698.3,165.25
+ORD-1122,2023-05-03,West,Office Supplies,Phones,Product-122,2261.06,-312.91
+ORD-1123,2023-05-04,Central,Furniture,Phones,Product-123,2081.98,478.25
+ORD-1124,2023-05-05,East,Furniture,Storage,Product-124,2904.9,580.66
+ORD-1125,2023-05-06,South,Office Supplies,Accessories,Product-125,4039.49,-435.08
+ORD-1126,2023-05-07,West,Furniture,Storage,Product-126,2738.17,-143.37
+ORD-1127,2023-05-08,East,Technology,Chairs,Product-127,3342.11,657.41
+ORD-1128,2023-05-09,South,Furniture,Chairs,Product-128,3715.49,-398.99
+ORD-1129,2023-05-10,South,Office Supplies,Storage,Product-129,2648.82,685.72
+ORD-1130,2023-05-11,South,Office Supplies,Accessories,Product-130,2191.4,26.87
+ORD-1131,2023-05-12,East,Office Supplies,Storage,Product-131,4395.66,-687.84
+ORD-1132,2023-05-13,East,Furniture,Accessories,Product-132,2145.78,446.05
+ORD-1133,2023-05-14,East,Office Supplies,Accessories,Product-133,2363.52,-31.31
+ORD-1134,2023-05-15,Central,Office Supplies,Binders,Product-134,4952.67,313.25
+ORD-1135,2023-05-16,East,Furniture,Accessories,Product-135,101.16,-14.55
+ORD-1136,2023-05-17,East,Technology,Phones,Product-136,1008.82,-200.46
+ORD-1137,2023-05-18,East,Furniture,Accessories,Product-137,1981.42,235.77
+ORD-1138,2023-05-19,Central,Office Supplies,Accessories,Product-138,4669.69,268.92
+ORD-1139,2023-05-20,East,Office Supplies,Accessories,Product-139,443.15,42.88
+ORD-1140,2023-05-21,South,Furniture,Chairs,Product-140,146.48,28.84
+ORD-1141,2023-05-22,East,Technology,Phones,Product-141,358.15,44.16
+ORD-1142,2023-05-23,South,Office Supplies,Phones,Product-142,533.86,-60.12
+ORD-1143,2023-05-24,South,Office Supplies,Storage,Product-143,284.22,-5.57
+ORD-1144,2023-05-25,South,Office Supplies,Binders,Product-144,2450.93,619.95
+ORD-1145,2023-05-26,Central,Furniture,Accessories,Product-145,2945.71,544.87
+ORD-1146,2023-05-27,Central,Office Supplies,Tables,Product-146,1431.27,112.09
+ORD-1147,2023-05-28,Central,Technology,Binders,Product-147,2051.61,-148.08
+ORD-1148,2023-05-29,East,Office Supplies,Binders,Product-148,549.33,-26.9
+ORD-1149,2023-05-30,South,Office Supplies,Phones,Product-149,1748.22,290.17
+ORD-1150,2023-05-31,Central,Technology,Binders,Product-150,2660.34,600.14
+ORD-1151,2023-06-01,Central,Office Supplies,Accessories,Product-151,3688.13,500.52
+ORD-1152,2023-06-02,East,Furniture,Accessories,Product-152,116.4,23.83
+ORD-1153,2023-06-03,Central,Furniture,Chairs,Product-153,2389.82,438.12
+ORD-1154,2023-06-04,East,Furniture,Accessories,Product-154,1555.31,-194.64
+ORD-1155,2023-06-05,West,Technology,Accessories,Product-155,4278.83,51.23
+ORD-1156,2023-06-06,Central,Office Supplies,Phones,Product-156,3606.21,-445.4
+ORD-1157,2023-06-07,West,Furniture,Accessories,Product-157,2986.63,-246.05
+ORD-1158,2023-06-08,East,Technology,Chairs,Product-158,1458.6,342.23
+ORD-1159,2023-06-09,South,Office Supplies,Tables,Product-159,4560.66,166.22
+ORD-1160,2023-06-10,Central,Technology,Phones,Product-160,320.99,21.72
+ORD-1161,2023-06-11,East,Furniture,Tables,Product-161,636.39,-70.5
+ORD-1162,2023-06-12,South,Furniture,Phones,Product-162,2018.99,-88.56
+ORD-1163,2023-06-13,South,Furniture,Storage,Product-163,709.74,-60.24
+ORD-1164,2023-06-14,West,Technology,Binders,Product-164,4786.44,-463.84
+ORD-1165,2023-06-15,East,Technology,Storage,Product-165,4010.15,477.13
+ORD-1166,2023-06-16,South,Furniture,Accessories,Product-166,1369.01,-97.96
+ORD-1167,2023-06-17,Central,Technology,Tables,Product-167,2983.92,346.16
+ORD-1168,2023-06-18,Central,Furniture,Accessories,Product-168,4913.42,-839.08
+ORD-1169,2023-06-19,West,Furniture,Binders,Product-169,4432.57,-572.3
+ORD-1170,2023-06-20,South,Office Supplies,Phones,Product-170,3043.91,-190.94
+ORD-1171,2023-06-21,East,Technology,Binders,Product-171,4528.25,446.14
+ORD-1172,2023-06-22,Central,Furniture,Chairs,Product-172,4947.01,682.29
+ORD-1173,2023-06-23,South,Furniture,Binders,Product-173,3742.43,79.93
+ORD-1174,2023-06-24,South,Technology,Chairs,Product-174,418.43,9.58
+ORD-1175,2023-06-25,West,Office Supplies,Binders,Product-175,2067.74,335.51
+ORD-1176,2023-06-26,Central,Office Supplies,Chairs,Product-176,4205.35,-807.8
+ORD-1177,2023-06-27,Central,Furniture,Tables,Product-177,1229.79,-36.22
+ORD-1178,2023-06-28,East,Technology,Accessories,Product-178,4170.15,873.04
+ORD-1179,2023-06-29,Central,Office Supplies,Accessories,Product-179,689.66,70.08
+ORD-1180,2023-06-30,East,Technology,Storage,Product-180,330.03,-10.36
+ORD-1181,2023-07-01,Central,Technology,Accessories,Product-181,1982.04,500.99
+ORD-1182,2023-07-02,West,Furniture,Phones,Product-182,279.99,52.17
+ORD-1183,2023-07-03,Central,Office Supplies,Binders,Product-183,4790.62,-323.62
+ORD-1184,2023-07-04,East,Furniture,Storage,Product-184,4148.41,508.78
+ORD-1185,2023-07-05,East,Office Supplies,Phones,Product-185,4023.77,393.83
+ORD-1186,2023-07-06,West,Office Supplies,Phones,Product-186,3185.91,1.89
+ORD-1187,2023-07-07,Central,Office Supplies,Chairs,Product-187,1159.99,-19.17
+ORD-1188,2023-07-08,Central,Office Supplies,Accessories,Product-188,2639.48,-74.49
+ORD-1189,2023-07-09,West,Office Supplies,Tables,Product-189,3026.64,328.63
+ORD-1190,2023-07-10,Central,Technology,Tables,Product-190,2672.65,56.67
+ORD-1191,2023-07-11,Central,Furniture,Storage,Product-191,1375.14,296.94
+ORD-1192,2023-07-12,East,Technology,Tables,Product-192,2624.71,353.81
+ORD-1193,2023-07-13,Central,Office Supplies,Binders,Product-193,2506.81,-413.71
+ORD-1194,2023-07-14,Central,Furniture,Tables,Product-194,4982.05,598.27
+ORD-1195,2023-07-15,West,Office Supplies,Storage,Product-195,4497.44,-289.75
+ORD-1196,2023-07-16,West,Furniture,Tables,Product-196,2370.57,228.54
+ORD-1197,2023-07-17,South,Technology,Binders,Product-197,3152.39,441.54
+ORD-1198,2023-07-18,East,Furniture,Chairs,Product-198,3764.57,-318.43
+ORD-1199,2023-07-19,Central,Furniture,Storage,Product-199,270.84,7.7
+ORD-1200,2023-07-20,Central,Furniture,Chairs,Product-200,4485.12,-470.21
+ORD-1201,2023-07-21,South,Furniture,Chairs,Product-201,4314.62,-750.01
+ORD-1202,2023-07-22,Central,Furniture,Chairs,Product-202,2341.42,-25.2
+ORD-1203,2023-07-23,East,Office Supplies,Phones,Product-203,2016.73,-37.37
+ORD-1204,2023-07-24,South,Furniture,Accessories,Product-204,1437.5,428.0
+ORD-1205,2023-07-25,East,Furniture,Phones,Product-205,2435.72,56.45
+ORD-1206,2023-07-26,South,Technology,Accessories,Product-206,317.45,-10.54
+ORD-1207,2023-07-27,South,Furniture,Chairs,Product-207,4275.75,385.83
+ORD-1208,2023-07-28,West,Technology,Storage,Product-208,273.57,-42.57
+ORD-1209,2023-07-29,East,Office Supplies,Accessories,Product-209,1712.35,480.88
+ORD-1210,2023-07-30,Central,Furniture,Binders,Product-210,4664.79,548.02
+ORD-1211,2023-07-31,Central,Technology,Binders,Product-211,3702.54,656.9
+ORD-1212,2023-08-01,East,Technology,Tables,Product-212,1478.82,-169.71
+ORD-1213,2023-08-02,Central,Office Supplies,Accessories,Product-213,1337.98,6.34
+ORD-1214,2023-08-03,Central,Furniture,Storage,Product-214,124.9,1.42
+ORD-1215,2023-08-04,East,Furniture,Phones,Product-215,3509.0,740.06
+ORD-1216,2023-08-05,South,Technology,Chairs,Product-216,339.04,-67.6
+ORD-1217,2023-08-06,East,Furniture,Tables,Product-217,2709.75,-134.33
+ORD-1218,2023-08-07,South,Technology,Binders,Product-218,4814.4,1399.15
+ORD-1219,2023-08-08,Central,Furniture,Phones,Product-219,636.4,23.83
+ORD-1220,2023-08-09,Central,Technology,Phones,Product-220,4482.95,-39.17
+ORD-1221,2023-08-10,Central,Furniture,Chairs,Product-221,4958.23,-694.58
+ORD-1222,2023-08-11,West,Office Supplies,Accessories,Product-222,401.43,115.24
+ORD-1223,2023-08-12,South,Furniture,Binders,Product-223,4426.24,-840.93
+ORD-1224,2023-08-13,West,Furniture,Storage,Product-224,2628.79,443.19
+ORD-1225,2023-08-14,West,Office Supplies,Phones,Product-225,4541.92,837.08
+ORD-1226,2023-08-15,East,Furniture,Chairs,Product-226,2899.46,-226.66
+ORD-1227,2023-08-16,West,Office Supplies,Storage,Product-227,3344.35,454.09
+ORD-1228,2023-08-17,East,Furniture,Accessories,Product-228,2764.52,-424.45
+ORD-1229,2023-08-18,East,Technology,Binders,Product-229,4336.02,-309.92
+ORD-1230,2023-08-19,West,Technology,Accessories,Product-230,3696.16,716.87
+ORD-1231,2023-08-20,South,Furniture,Phones,Product-231,2654.18,616.68
+ORD-1232,2023-08-21,South,Furniture,Storage,Product-232,4353.99,453.87
+ORD-1233,2023-08-22,South,Furniture,Storage,Product-233,1301.9,69.55
+ORD-1234,2023-08-23,South,Technology,Storage,Product-234,870.97,-104.82
+ORD-1235,2023-08-24,South,Furniture,Phones,Product-235,885.96,-149.24
+ORD-1236,2023-08-25,West,Technology,Phones,Product-236,1736.64,-245.17
+ORD-1237,2023-08-26,West,Office Supplies,Accessories,Product-237,1269.58,-109.59
+ORD-1238,2023-08-27,Central,Technology,Tables,Product-238,4657.44,-135.82
+ORD-1239,2023-08-28,South,Technology,Accessories,Product-239,618.59,-5.9
+ORD-1240,2023-08-29,West,Office Supplies,Binders,Product-240,3525.05,-94.61
+ORD-1241,2023-08-30,Central,Technology,Chairs,Product-241,1027.19,-82.66
+ORD-1242,2023-08-31,South,Furniture,Storage,Product-242,4420.02,242.49
+ORD-1243,2023-09-01,East,Furniture,Tables,Product-243,4810.44,1022.91
+ORD-1244,2023-09-02,Central,Technology,Chairs,Product-244,2380.8,-143.2
+ORD-1245,2023-09-03,West,Furniture,Tables,Product-245,4407.45,1195.27
+ORD-1246,2023-09-04,East,Technology,Accessories,Product-246,125.21,29.63
+ORD-1247,2023-09-05,East,Furniture,Phones,Product-247,4117.74,-490.5
+ORD-1248,2023-09-06,East,Furniture,Storage,Product-248,1220.26,235.68
+ORD-1249,2023-09-07,Central,Technology,Accessories,Product-249,4552.64,397.42
+ORD-1250,2023-09-08,West,Furniture,Chairs,Product-250,105.49,8.79
+ORD-1251,2023-09-09,East,Technology,Chairs,Product-251,2825.29,-12.65
+ORD-1252,2023-09-10,South,Furniture,Chairs,Product-252,3807.52,192.57
+ORD-1253,2023-09-11,East,Furniture,Chairs,Product-253,1367.57,-1.93
+ORD-1254,2023-09-12,East,Office Supplies,Chairs,Product-254,1046.35,73.1
+ORD-1255,2023-09-13,Central,Office Supplies,Tables,Product-255,512.08,58.36
+ORD-1256,2023-09-14,Central,Technology,Accessories,Product-256,1699.52,233.09
+ORD-1257,2023-09-15,West,Office Supplies,Storage,Product-257,2843.24,188.34
+ORD-1258,2023-09-16,South,Technology,Phones,Product-258,667.63,107.3
+ORD-1259,2023-09-17,Central,Office Supplies,Phones,Product-259,1945.81,-251.71
+ORD-1260,2023-09-18,East,Furniture,Accessories,Product-260,144.45,-13.58
+ORD-1261,2023-09-19,West,Technology,Accessories,Product-261,4111.53,860.82
+ORD-1262,2023-09-20,East,Technology,Phones,Product-262,729.4,-28.25
+ORD-1263,2023-09-21,East,Furniture,Phones,Product-263,1488.38,-280.64
+ORD-1264,2023-09-22,Central,Technology,Tables,Product-264,190.3,-23.43
+ORD-1265,2023-09-23,West,Technology,Binders,Product-265,2217.98,-195.61
+ORD-1266,2023-09-24,South,Office Supplies,Storage,Product-266,4216.6,1175.0
+ORD-1267,2023-09-25,South,Technology,Chairs,Product-267,2021.54,174.91
+ORD-1268,2023-09-26,Central,Furniture,Binders,Product-268,979.54,260.92
+ORD-1269,2023-09-27,Central,Office Supplies,Accessories,Product-269,3793.12,332.21
+ORD-1270,2023-09-28,West,Office Supplies,Phones,Product-270,3965.15,157.33
+ORD-1271,2023-09-29,South,Furniture,Binders,Product-271,951.39,-41.04
+ORD-1272,2023-09-30,South,Furniture,Storage,Product-272,3877.19,400.07
+ORD-1273,2023-10-01,South,Office Supplies,Accessories,Product-273,4741.76,-618.33
+ORD-1274,2023-10-02,East,Technology,Chairs,Product-274,915.25,228.02
+ORD-1275,2023-10-03,South,Office Supplies,Chairs,Product-275,3877.82,832.44
+ORD-1276,2023-10-04,East,Furniture,Storage,Product-276,3572.0,-147.29
+ORD-1277,2023-10-05,West,Office Supplies,Storage,Product-277,2420.51,669.03
+ORD-1278,2023-10-06,East,Furniture,Phones,Product-278,383.81,81.6
+ORD-1279,2023-10-07,West,Office Supplies,Chairs,Product-279,466.0,62.05
+ORD-1280,2023-10-08,South,Technology,Accessories,Product-280,4276.83,-594.99
+ORD-1281,2023-10-09,South,Office Supplies,Binders,Product-281,4951.73,193.7
+ORD-1282,2023-10-10,West,Office Supplies,Accessories,Product-282,3412.66,181.05
+ORD-1283,2023-10-11,Central,Furniture,Tables,Product-283,2285.2,-191.33
+ORD-1284,2023-10-12,West,Furniture,Tables,Product-284,3273.11,-523.75
+ORD-1285,2023-10-13,Central,Furniture,Storage,Product-285,3012.54,567.45
+ORD-1286,2023-10-14,East,Office Supplies,Phones,Product-286,1979.7,-275.14
+ORD-1287,2023-10-15,East,Technology,Tables,Product-287,421.57,40.95
+ORD-1288,2023-10-16,East,Furniture,Chairs,Product-288,4125.41,1106.54
+ORD-1289,2023-10-17,South,Furniture,Accessories,Product-289,1921.98,457.53
+ORD-1290,2023-10-18,East,Office Supplies,Accessories,Product-290,4112.05,-251.34
+ORD-1291,2023-10-19,Central,Furniture,Storage,Product-291,1337.29,301.86
+ORD-1292,2023-10-20,East,Technology,Binders,Product-292,105.04,-20.99
+ORD-1293,2023-10-21,West,Technology,Storage,Product-293,878.8,-167.99
+ORD-1294,2023-10-22,West,Furniture,Binders,Product-294,2395.84,242.64
+ORD-1295,2023-10-23,South,Furniture,Storage,Product-295,4727.09,-83.2
+ORD-1296,2023-10-24,West,Office Supplies,Storage,Product-296,600.75,-4.07
+ORD-1297,2023-10-25,Central,Technology,Storage,Product-297,4285.63,352.37
+ORD-1298,2023-10-26,East,Technology,Binders,Product-298,2682.42,-279.26
+ORD-1299,2023-10-27,South,Furniture,Binders,Product-299,4147.01,-390.33
+ORD-1300,2023-10-28,East,Office Supplies,Storage,Product-300,1562.03,66.08
+ORD-1301,2023-10-29,East,Technology,Tables,Product-301,4215.74,746.72
+ORD-1302,2023-10-30,Central,Technology,Phones,Product-302,3886.83,426.58
+ORD-1303,2023-10-31,West,Office Supplies,Phones,Product-303,1227.26,-62.99
+ORD-1304,2023-11-01,West,Office Supplies,Phones,Product-304,743.54,11.28
+ORD-1305,2023-11-02,East,Technology,Binders,Product-305,4353.47,-499.2
+ORD-1306,2023-11-03,South,Technology,Binders,Product-306,4819.86,-784.12
+ORD-1307,2023-11-04,West,Office Supplies,Tables,Product-307,253.38,48.48
+ORD-1308,2023-11-05,South,Technology,Phones,Product-308,3683.22,-247.9
+ORD-1309,2023-11-06,West,Furniture,Phones,Product-309,4556.67,-506.32
+ORD-1310,2023-11-07,South,Furniture,Storage,Product-310,4301.06,627.13
+ORD-1311,2023-11-08,Central,Office Supplies,Binders,Product-311,4826.15,526.18
+ORD-1312,2023-11-09,South,Office Supplies,Phones,Product-312,3824.46,445.91
+ORD-1313,2023-11-10,Central,Office Supplies,Accessories,Product-313,2267.26,-193.97
+ORD-1314,2023-11-11,Central,Furniture,Tables,Product-314,1628.56,-136.27
+ORD-1315,2023-11-12,South,Technology,Accessories,Product-315,1671.64,-149.78
+ORD-1316,2023-11-13,Central,Furniture,Accessories,Product-316,3649.67,-412.86
+ORD-1317,2023-11-14,East,Technology,Tables,Product-317,3754.6,480.07
+ORD-1318,2023-11-15,Central,Furniture,Accessories,Product-318,1081.76,242.32
+ORD-1319,2023-11-16,West,Technology,Phones,Product-319,4353.8,706.01
+ORD-1320,2023-11-17,South,Furniture,Binders,Product-320,3603.13,706.38
+ORD-1321,2023-11-18,East,Office Supplies,Tables,Product-321,2857.48,6.86
+ORD-1322,2023-11-19,South,Furniture,Storage,Product-322,2410.51,306.23
+ORD-1323,2023-11-20,West,Technology,Accessories,Product-323,2761.84,-63.2
+ORD-1324,2023-11-21,West,Furniture,Tables,Product-324,880.3,55.24
+ORD-1325,2023-11-22,West,Furniture,Chairs,Product-325,1098.14,44.82
+ORD-1326,2023-11-23,Central,Furniture,Chairs,Product-326,546.71,-60.99
+ORD-1327,2023-11-24,Central,Office Supplies,Binders,Product-327,852.92,-5.51
+ORD-1328,2023-11-25,South,Furniture,Phones,Product-328,2323.1,654.91
+ORD-1329,2023-11-26,South,Office Supplies,Binders,Product-329,2698.74,-204.32
+ORD-1330,2023-11-27,East,Office Supplies,Binders,Product-330,187.52,-24.96
+ORD-1331,2023-11-28,East,Furniture,Binders,Product-331,4004.31,37.2
+ORD-1332,2023-11-29,South,Furniture,Binders,Product-332,1541.42,300.84
+ORD-1333,2023-11-30,Central,Furniture,Storage,Product-333,4568.0,416.03
+ORD-1334,2023-12-01,West,Technology,Storage,Product-334,4840.81,680.07
+ORD-1335,2023-12-02,South,Furniture,Tables,Product-335,1008.75,-106.07
+ORD-1336,2023-12-03,East,Office Supplies,Chairs,Product-336,2364.28,258.83
+ORD-1337,2023-12-04,Central,Furniture,Binders,Product-337,106.04,-4.06
+ORD-1338,2023-12-05,South,Technology,Tables,Product-338,3031.8,658.36
+ORD-1339,2023-12-06,South,Furniture,Chairs,Product-339,3075.8,352.64
+ORD-1340,2023-12-07,Central,Technology,Accessories,Product-340,1312.95,-132.05
+ORD-1341,2023-12-08,South,Technology,Phones,Product-341,2836.22,-475.61
+ORD-1342,2023-12-09,Central,Furniture,Storage,Product-342,1205.15,-215.34
+ORD-1343,2023-12-10,West,Office Supplies,Accessories,Product-343,888.04,-12.7
+ORD-1344,2023-12-11,Central,Technology,Chairs,Product-344,3292.45,-220.84
+ORD-1345,2023-12-12,Central,Furniture,Accessories,Product-345,1697.03,208.81
+ORD-1346,2023-12-13,Central,Furniture,Phones,Product-346,2992.29,148.62
+ORD-1347,2023-12-14,South,Office Supplies,Chairs,Product-347,2222.91,-148.91
+ORD-1348,2023-12-15,South,Technology,Accessories,Product-348,4923.32,-617.29
+ORD-1349,2023-12-16,Central,Technology,Storage,Product-349,832.95,-113.61
+ORD-1350,2023-12-17,South,Furniture,Storage,Product-350,2376.53,552.14
+ORD-1351,2023-12-18,East,Furniture,Tables,Product-351,3434.24,-268.77
+ORD-1352,2023-12-19,East,Office Supplies,Accessories,Product-352,2038.17,256.51
+ORD-1353,2023-12-20,South,Office Supplies,Binders,Product-353,4876.03,1001.26
+ORD-1354,2023-12-21,South,Technology,Accessories,Product-354,3637.25,389.33
+ORD-1355,2023-12-22,Central,Technology,Chairs,Product-355,3319.22,762.7
+ORD-1356,2023-12-23,West,Furniture,Chairs,Product-356,3809.59,-14.49
+ORD-1357,2023-12-24,South,Technology,Accessories,Product-357,4767.98,1326.03
+ORD-1358,2023-12-25,East,Office Supplies,Phones,Product-358,4548.31,-606.87
+ORD-1359,2023-12-26,Central,Office Supplies,Storage,Product-359,3649.0,-543.43
+ORD-1360,2023-12-27,South,Furniture,Chairs,Product-360,3770.89,487.75
+ORD-1361,2023-12-28,East,Office Supplies,Storage,Product-361,815.02,221.21
+ORD-1362,2023-12-29,East,Office Supplies,Chairs,Product-362,603.68,123.42
+ORD-1363,2023-12-30,West,Office Supplies,Tables,Product-363,2897.43,-468.78
+ORD-1364,2023-12-31,Central,Office Supplies,Binders,Product-364,190.0,-11.46
+ORD-1365,2024-01-01,Central,Furniture,Chairs,Product-365,2463.55,653.23
+ORD-1366,2024-01-02,West,Furniture,Storage,Product-366,1130.71,-83.07
+ORD-1367,2024-01-03,West,Technology,Tables,Product-367,1795.48,342.19
+ORD-1368,2024-01-04,Central,Office Supplies,Chairs,Product-368,3901.44,829.31
+ORD-1369,2024-01-05,Central,Technology,Phones,Product-369,4712.06,224.89
+ORD-1370,2024-01-06,South,Furniture,Binders,Product-370,454.84,-3.1
+ORD-1371,2024-01-07,South,Furniture,Chairs,Product-371,2717.79,68.11
+ORD-1372,2024-01-08,West,Furniture,Tables,Product-372,4424.41,-382.79
+ORD-1373,2024-01-09,South,Furniture,Phones,Product-373,504.29,123.4
+ORD-1374,2024-01-10,East,Furniture,Accessories,Product-374,4140.12,104.79
+ORD-1375,2024-01-11,South,Furniture,Tables,Product-375,1853.23,447.05
+ORD-1376,2024-01-12,South,Furniture,Tables,Product-376,1678.26,-246.96
+ORD-1377,2024-01-13,East,Office Supplies,Phones,Product-377,4889.59,1438.21
+ORD-1378,2024-01-14,West,Technology,Tables,Product-378,1084.21,23.46
+ORD-1379,2024-01-15,East,Furniture,Phones,Product-379,3496.65,-615.71
+ORD-1380,2024-01-16,South,Office Supplies,Chairs,Product-380,4125.06,-746.59
+ORD-1381,2024-01-17,West,Office Supplies,Phones,Product-381,301.8,52.24
+ORD-1382,2024-01-18,South,Technology,Phones,Product-382,3384.89,438.4
+ORD-1383,2024-01-19,East,Furniture,Binders,Product-383,4762.59,957.59
+ORD-1384,2024-01-20,East,Technology,Phones,Product-384,708.68,-104.4
+ORD-1385,2024-01-21,South,Furniture,Phones,Product-385,4491.48,-818.41
+ORD-1386,2024-01-22,Central,Office Supplies,Accessories,Product-386,3014.41,163.65
+ORD-1387,2024-01-23,Central,Office Supplies,Chairs,Product-387,3121.36,-19.36
+ORD-1388,2024-01-24,East,Office Supplies,Binders,Product-388,3103.43,96.12
+ORD-1389,2024-01-25,East,Office Supplies,Accessories,Product-389,1564.3,462.71
+ORD-1390,2024-01-26,Central,Technology,Storage,Product-390,4682.49,1336.27
+ORD-1391,2024-01-27,Central,Furniture,Chairs,Product-391,4742.02,1285.84
+ORD-1392,2024-01-28,South,Furniture,Chairs,Product-392,3163.99,607.24
+ORD-1393,2024-01-29,South,Technology,Storage,Product-393,3938.77,-88.93
+ORD-1394,2024-01-30,Central,Furniture,Phones,Product-394,3100.06,18.8
+ORD-1395,2024-01-31,South,Office Supplies,Accessories,Product-395,2473.55,185.04
+ORD-1396,2024-02-01,South,Furniture,Tables,Product-396,3338.02,718.57
+ORD-1397,2024-02-02,West,Office Supplies,Binders,Product-397,2809.71,-465.41
+ORD-1398,2024-02-03,South,Technology,Tables,Product-398,3027.63,36.78
+ORD-1399,2024-02-04,East,Furniture,Storage,Product-399,3940.78,-625.37
+ORD-1400,2024-02-05,South,Technology,Chairs,Product-400,2456.43,140.82
+ORD-1401,2024-02-06,South,Furniture,Chairs,Product-401,299.7,74.76
+ORD-1402,2024-02-07,Central,Office Supplies,Binders,Product-402,903.6,172.81
+ORD-1403,2024-02-08,East,Technology,Chairs,Product-403,2249.18,-193.61
+ORD-1404,2024-02-09,South,Furniture,Chairs,Product-404,3651.65,1051.66
+ORD-1405,2024-02-10,South,Office Supplies,Binders,Product-405,3007.07,401.97
+ORD-1406,2024-02-11,West,Technology,Accessories,Product-406,3286.44,-640.15
+ORD-1407,2024-02-12,South,Technology,Accessories,Product-407,2448.47,-177.01
+ORD-1408,2024-02-13,South,Furniture,Binders,Product-408,3117.14,-217.09
+ORD-1409,2024-02-14,West,Furniture,Storage,Product-409,1712.19,-283.15
+ORD-1410,2024-02-15,Central,Furniture,Chairs,Product-410,2403.89,672.88
+ORD-1411,2024-02-16,South,Office Supplies,Chairs,Product-411,3746.97,146.61
+ORD-1412,2024-02-17,West,Furniture,Storage,Product-412,4371.98,1083.85
+ORD-1413,2024-02-18,East,Technology,Accessories,Product-413,2224.91,-86.53
+ORD-1414,2024-02-19,Central,Technology,Phones,Product-414,313.94,-43.13
+ORD-1415,2024-02-20,East,Furniture,Phones,Product-415,892.2,33.16
+ORD-1416,2024-02-21,East,Furniture,Phones,Product-416,202.22,-28.92
+ORD-1417,2024-02-22,West,Technology,Accessories,Product-417,3300.99,141.97
+ORD-1418,2024-02-23,South,Office Supplies,Accessories,Product-418,1728.34,449.63
+ORD-1419,2024-02-24,West,Furniture,Storage,Product-419,2758.15,166.55
+ORD-1420,2024-02-25,West,Furniture,Chairs,Product-420,2517.06,272.47
+ORD-1421,2024-02-26,West,Technology,Storage,Product-421,499.48,-60.78
+ORD-1422,2024-02-27,West,Furniture,Storage,Product-422,2075.98,-369.8
+ORD-1423,2024-02-28,Central,Office Supplies,Accessories,Product-423,1180.75,-170.73
+ORD-1424,2024-02-29,South,Technology,Phones,Product-424,2150.16,213.44
+ORD-1425,2024-03-01,East,Furniture,Tables,Product-425,1097.53,-167.37
+ORD-1426,2024-03-02,East,Technology,Chairs,Product-426,4218.22,-50.63
+ORD-1427,2024-03-03,South,Furniture,Accessories,Product-427,953.55,71.56
+ORD-1428,2024-03-04,East,Furniture,Phones,Product-428,4807.82,-27.28
+ORD-1429,2024-03-05,South,Furniture,Tables,Product-429,2137.95,-252.62
+ORD-1430,2024-03-06,East,Office Supplies,Tables,Product-430,4246.6,-267.98
+ORD-1431,2024-03-07,West,Office Supplies,Accessories,Product-431,3180.95,840.28
+ORD-1432,2024-03-08,East,Technology,Binders,Product-432,3703.22,511.01
+ORD-1433,2024-03-09,South,Furniture,Chairs,Product-433,3861.85,185.46
+ORD-1434,2024-03-10,South,Furniture,Tables,Product-434,2573.74,-498.39
+ORD-1435,2024-03-11,South,Office Supplies,Accessories,Product-435,2762.17,818.18
+ORD-1436,2024-03-12,South,Furniture,Accessories,Product-436,2618.58,355.41
+ORD-1437,2024-03-13,South,Office Supplies,Phones,Product-437,2981.49,-123.85
+ORD-1438,2024-03-14,Central,Furniture,Binders,Product-438,244.03,58.48
+ORD-1439,2024-03-15,Central,Technology,Chairs,Product-439,2038.02,-144.26
+ORD-1440,2024-03-16,East,Furniture,Storage,Product-440,3070.32,221.09
+ORD-1441,2024-03-17,South,Furniture,Phones,Product-441,3028.85,357.51
+ORD-1442,2024-03-18,East,Office Supplies,Tables,Product-442,3985.48,-356.57
+ORD-1443,2024-03-19,South,Furniture,Tables,Product-443,3309.55,957.12
+ORD-1444,2024-03-20,South,Furniture,Phones,Product-444,4961.45,863.77
+ORD-1445,2024-03-21,Central,Office Supplies,Accessories,Product-445,1490.89,117.64
+ORD-1446,2024-03-22,Central,Technology,Tables,Product-446,1859.84,-204.03
+ORD-1447,2024-03-23,West,Technology,Binders,Product-447,1980.85,-342.83
+ORD-1448,2024-03-24,Central,Office Supplies,Chairs,Product-448,2382.48,-95.23
+ORD-1449,2024-03-25,West,Office Supplies,Binders,Product-449,4196.39,741.06
+ORD-1450,2024-03-26,West,Office Supplies,Tables,Product-450,1255.38,-82.02
+ORD-1451,2024-03-27,West,Office Supplies,Storage,Product-451,3902.4,272.3
+ORD-1452,2024-03-28,West,Office Supplies,Chairs,Product-452,2086.02,342.05
+ORD-1453,2024-03-29,West,Technology,Chairs,Product-453,3049.09,-445.25
+ORD-1454,2024-03-30,East,Technology,Phones,Product-454,3199.45,456.4
+ORD-1455,2024-03-31,Central,Office Supplies,Phones,Product-455,1926.96,-296.88
+ORD-1456,2024-04-01,West,Furniture,Storage,Product-456,2611.81,738.01
+ORD-1457,2024-04-02,South,Office Supplies,Accessories,Product-457,2123.85,93.87
+ORD-1458,2024-04-03,Central,Furniture,Chairs,Product-458,438.75,-54.7
+ORD-1459,2024-04-04,Central,Office Supplies,Storage,Product-459,2242.11,-64.59
+ORD-1460,2024-04-05,West,Office Supplies,Phones,Product-460,577.23,3.87
+ORD-1461,2024-04-06,East,Technology,Phones,Product-461,2084.6,373.34
+ORD-1462,2024-04-07,West,Furniture,Chairs,Product-462,3005.3,516.05
+ORD-1463,2024-04-08,East,Furniture,Binders,Product-463,2939.13,311.46
+ORD-1464,2024-04-09,South,Technology,Tables,Product-464,3346.84,-492.1
+ORD-1465,2024-04-10,Central,Technology,Phones,Product-465,566.78,-70.4
+ORD-1466,2024-04-11,South,Technology,Accessories,Product-466,3295.4,-504.6
+ORD-1467,2024-04-12,East,Technology,Accessories,Product-467,1629.53,144.35
+ORD-1468,2024-04-13,East,Furniture,Phones,Product-468,2055.33,490.34
+ORD-1469,2024-04-14,South,Furniture,Binders,Product-469,4304.13,72.74
+ORD-1470,2024-04-15,East,Office Supplies,Binders,Product-470,144.25,-17.25
+ORD-1471,2024-04-16,South,Office Supplies,Storage,Product-471,2983.22,235.74
+ORD-1472,2024-04-17,Central,Technology,Accessories,Product-472,3033.7,624.57
+ORD-1473,2024-04-18,South,Technology,Storage,Product-473,2043.63,349.17
+ORD-1474,2024-04-19,Central,Technology,Accessories,Product-474,1261.44,303.66
+ORD-1475,2024-04-20,South,Office Supplies,Tables,Product-475,1249.9,-76.31
+ORD-1476,2024-04-21,East,Office Supplies,Tables,Product-476,4430.18,-456.41
+ORD-1477,2024-04-22,South,Office Supplies,Chairs,Product-477,2265.92,543.61
+ORD-1478,2024-04-23,East,Office Supplies,Storage,Product-478,1721.36,221.68
+ORD-1479,2024-04-24,South,Office Supplies,Phones,Product-479,2299.01,-102.39
+ORD-1480,2024-04-25,South,Office Supplies,Storage,Product-480,3380.01,578.57
+ORD-1481,2024-04-26,West,Office Supplies,Phones,Product-481,814.21,169.0
+ORD-1482,2024-04-27,East,Technology,Binders,Product-482,2302.23,247.46
+ORD-1483,2024-04-28,West,Technology,Storage,Product-483,2980.63,429.04
+ORD-1484,2024-04-29,East,Technology,Binders,Product-484,4748.06,-58.73
+ORD-1485,2024-04-30,West,Technology,Tables,Product-485,1337.39,92.75
+ORD-1486,2024-05-01,Central,Office Supplies,Tables,Product-486,1860.33,115.49
+ORD-1487,2024-05-02,South,Furniture,Chairs,Product-487,1958.86,438.83
+ORD-1488,2024-05-03,East,Office Supplies,Storage,Product-488,3067.14,674.72
+ORD-1489,2024-05-04,East,Furniture,Binders,Product-489,1847.99,399.79
+ORD-1490,2024-05-05,South,Technology,Phones,Product-490,2714.21,-527.87
+ORD-1491,2024-05-06,East,Office Supplies,Tables,Product-491,3930.77,686.99
+ORD-1492,2024-05-07,East,Technology,Tables,Product-492,3556.39,637.8
+ORD-1493,2024-05-08,West,Office Supplies,Phones,Product-493,2287.21,318.36
+ORD-1494,2024-05-09,East,Technology,Binders,Product-494,4334.66,772.14
+ORD-1495,2024-05-10,Central,Furniture,Binders,Product-495,2834.89,626.47
+ORD-1496,2024-05-11,Central,Furniture,Storage,Product-496,2745.54,96.53
+ORD-1497,2024-05-12,South,Furniture,Storage,Product-497,267.52,13.65
+ORD-1498,2024-05-13,East,Office Supplies,Accessories,Product-498,4934.8,-679.24
+ORD-1499,2024-05-14,South,Furniture,Accessories,Product-499,702.56,-5.14
